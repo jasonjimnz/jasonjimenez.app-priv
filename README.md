@@ -66,6 +66,14 @@ The frontend and backend will be available at their respective ports as defined 
 
 ## Contributing
 
+
+## Extending Functionality
+
+For detailed instructions on extending the backend and frontend, see:
+
+- [Backend Development Guide](./backend/Backend.md)
+- [Frontend Development Guide](./frontend/Frontend.md)
+
 Contributions are welcome! Please open issues or submit pull requests.
 
 ## License
